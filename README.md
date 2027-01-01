@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm YOUR NAME
+# 👋 Hey, I'm gowtham (alias)spartan
 
 ### 💻 Aspiring AI & Machine Learning Engineer
 
